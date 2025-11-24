@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of ConnectUp",
+  "description": "A minimal, futuristic swipe-based platform connecting founders and investors.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
